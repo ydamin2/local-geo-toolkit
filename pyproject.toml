@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-geo-toolkit"
+version = "0.1.0"
+description = "Free GEO/SEO helpers for local businesses: profile audit, schema.org JSON-LD, FAQ markup and llms.txt generation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["geo", "seo", "local-business", "schema-org", "llms-txt", "generative-engine-optimization"]
+
+[project.scripts]
+local-geo = "local_geo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

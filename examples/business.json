@@ -1,0 +1,13 @@
+{
+  "name": "Example Coconut Desserts",
+  "schema_type": "Restaurant",
+  "category": "Dessert shop",
+  "address": "1 Main St, Quincy, MA",
+  "phone": "617-555-0100",
+  "hours": "Mo-Su 11:00-22:00",
+  "website": "https://example.com",
+  "description": "Fresh coconut jelly, mango pomelo sago and Asian desserts.",
+  "price_range": "$$",
+  "geo": {"lat": 42.25, "lng": -71.0},
+  "same_as": ["https://instagram.com/example"]
+}
